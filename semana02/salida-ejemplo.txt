@@ -1,0 +1,105 @@
+=== /etc ===
+/etc guarda archivos de configuracion del sistema en texto plano.
+DIR_COLORS
+bash.bashrc
+docx2txt.config
+fstab
+gitattributes
+gitconfig
+hosts
+inputrc
+install-options.txt
+minttyrc
+msystem
+msystem.d
+mtab
+nanorc
+networks
+nsswitch.conf
+package-versions.txt
+pkcs11
+pki
+profile
+--------------------------------------------------
+
+=== /var ===
+/var guarda datos que cambian: registros, colas y caches.
+--------------------------------------------------
+
+=== /home ===
+/home contiene un subdirectorio por usuario con sus archivos personales.
+--------------------------------------------------
+
+=== /bin ===
+/bin contiene programas esenciales disponibles para todo usuario.
+[.exe
+addgnupghome
+applygnupgdefaults
+arch.exe
+astextplain
+awk.exe
+b2sum.exe
+backup
+base32.exe
+base64.exe
+basename.exe
+basenc.exe
+bash.exe
+bashbug
+bunzip2.exe
+bzcat.exe
+bzcmp
+bzdiff
+bzegrep
+bzfgrep
+--------------------------------------------------
+
+=== /tmp ===
+/tmp contiene archivos temporales que se vacian al reiniciar.
+total 228M
+-rw-r--r-- 1 hnjem 197609    0 Nov 29 19:59 000dad72-155a-4538-8b90-a173ad801cd2.tmp
+-rw-r--r-- 1 hnjem 197609 2.4M Nov 28 15:12 00b8fced-6abb-4fee-91f1-7526fe996de6.tmp.webm
+-rw-r--r-- 1 hnjem 197609 385K Nov 28 22:37 01-semana1-github (1).pdf
+-rw-r--r-- 1 hnjem 197609 385K Nov 28 22:36 01-semana1-github.pdf
+-rw-r--r-- 1 hnjem 197609 618K Nov 28 15:12 013374ee-24bf-4899-92de-ccc60c392568.tmp.css
+-rw-r--r-- 1 hnjem 197609 8.3K Nov 28 12:35 01b92166-de76-40e6-b575-b08b823a98fe.tmp.mp3
+-rw-r--r-- 1 hnjem 197609 338K Nov 28 22:37 02-semana2-fundamentos (1).pdf
+-rw-r--r-- 1 hnjem 197609 338K Nov 28 22:36 02-semana2-fundamentos.pdf
+-rw-r--r-- 1 hnjem 197609 355K Nov 28 22:37 03-semana3-permisos (1).pdf
+-rw-r--r-- 1 hnjem 197609 355K Nov 28 22:36 03-semana3-permisos.pdf
+-rw-r--r-- 1 hnjem 197609 365K Nov 28 22:37 04-semana4-texto (1).pdf
+-rw-r--r-- 1 hnjem 197609 365K Nov 28 22:36 04-semana4-texto.pdf
+-rw-r--r-- 1 hnjem 197609 370K Nov 28 22:37 05-semana5-busqueda (1).pdf
+-rw-r--r-- 1 hnjem 197609 370K Nov 28 22:36 05-semana5-busqueda.pdf
+-rw-r--r-- 1 hnjem 197609 376K Nov 28 22:37 06-semana6-bashfundamentos (1).pdf
+-rw-r--r-- 1 hnjem 197609 376K Nov 28 22:36 06-semana6-bashfundamentos.pdf
+-rw-r--r-- 1 hnjem 197609 618K Nov 26 06:24 064e1a3b-b120-4bc2-815f-8b3335518341.tmp.css
+-rw-r--r-- 1 hnjem 197609 379K Nov 28 22:37 07-semana7-condicionales (1).pdf
+-rw-r--r-- 1 hnjem 197609 379K Nov 28 22:36 07-semana7-condicionales.pdf
+--------------------------------------------------
+
+=== /proc ===
+/proc es un sistema virtual: el kernel genera su contenido al leerlo.
+1565
+1566
+1899
+1909
+1910
+codesets
+cpuinfo
+cygdrive
+devices
+filesystems
+loadavg
+locales
+meminfo
+misc
+mounts
+net
+partitions
+registry
+registry32
+registry64
+--------------------------------------------------
+
+Exploracion completada.
