@@ -1,0 +1,5 @@
+=== Monitor de procesos ===
+Usuario: hnjem
+Fecha: Mon Nov 30 21:29:17     2026
+
+=== Procesos del usuario ordenados por %CPU ===
